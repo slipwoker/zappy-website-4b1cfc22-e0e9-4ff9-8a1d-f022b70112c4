@@ -2,13 +2,13 @@
 
 A unique e-commerce store specializing in physical products designed to support people going through career transitions. The product lineup includes a career change journal, career change crystals/stones, and a board game focused on career change and freelance writing. The brand has a holistic, introspective, and empowering vibe — blending self-development tools with creative and spiritual elements to guide people on their career transformation journey.
 
-Source: https://-4b1cfc22.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הדרך שלך לשינוי מתחילה כאן — אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
 
-URL: https://-4b1cfc22.zappy5.app
+URL: https://example.com
 Description: גלי כלים ייחודיים כמו מחברת לשינוי קריירה, קריסטלים ומשחק כתיבה שידריכו אותך במסע לשינוי מקצועי. התחילי לעצב את העתיד שלך עוד היום.
 
 הדרך שלך לשינוי מתחילה כאן — אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -495,7 +495,7 @@ Description: גלי כלים ייחודיים כמו מחברת לשינוי ק�
 
 ## ארגז הכלים הסודי לקריירה חדשה — אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
 
-URL: https://-4b1cfc22.zappy5.app/tools-for-the-journey
+URL: https://example.com/tools-for-the-journey
 Description: צללי לאוסף המוצרים שלנו: מחברת לשינוי קריירה, קריסטלים מעוררי השראה ומשחק כתיבה עצמאית. כל מה שצריך כדי להפוך את המסע שלך למרגש וממוקד.
 
 ארגז הכלים הסודי לקריירה חדשה — אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -959,7 +959,7 @@ Description: צללי לאוסף המוצרים שלנו: מחברת לשינו�
 
 ## הסיפור מאחורי המסע שלך — אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
 
-URL: https://-4b1cfc22.zappy5.app/about-the-journey
+URL: https://example.com/about-the-journey
 Description: הכירי את החזון שמאחורי המותג: שילוב של צמיחה אישית, כלים רוחניים ומשחקים יצירתיים שיעזרו לך לגלות איך לשנות קריירה בגיל 40 ומעבר. בואי לגלות את הכוח שבך.
 
 הסיפור מאחורי המסע שלך — אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -1462,7 +1462,7 @@ Description: הכירי את החזון שמאחורי המותג: שילוב ש
 
 ## דברי איתנו, המסע מחכה — אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
 
-URL: https://-4b1cfc22.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש לך שאלות על מחברת לשינוי קריירה או הכלים שלנו? צרי קשר עכשיו וקבלי תמיכה אישית שתעזור לך לעשות את הצעד הראשון לקריירה החדשה שלך.
 
 דברי איתנו, המסע מחכה — אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -1875,7 +1875,7 @@ Description: יש לך שאלות על מחברת לשינוי קריירה או
 
 ## מוצרים
 
-URL: https://-4b1cfc22.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
 
 מוצרים - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -2134,7 +2134,7 @@ Description: המוצרים שלנו - אם את חושבת על שינוי קר
 
 ## עגלת קניות
 
-URL: https://-4b1cfc22.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -2369,7 +2369,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-4b1cfc22.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -2790,7 +2790,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-4b1cfc22.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -3032,7 +3032,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-4b1cfc22.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -3429,7 +3429,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-4b1cfc22.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -3688,7 +3688,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-4b1cfc22.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -3976,7 +3976,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-4b1cfc22.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
 
 פרטי המוצר - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -4213,7 +4213,7 @@ Description: פרטי המוצר - אם את חושבת על שינוי קריי
 
 ## מוצרים
 
-URL: https://-4b1cfc22.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
 
 מוצרים - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
@@ -4474,7 +4474,7 @@ Description: מוצרים - אם את חושבת על שינוי קריירה כ
 
 ## מדיניות פרטיות
 
-URL: https://-4b1cfc22.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4753,7 +4753,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-4b1cfc22.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5041,7 +5041,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-4b1cfc22.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5348,7 +5348,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפנית
 
-URL: https://-4b1cfc22.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות - תודה שפנית
 
 תודה שפנית
