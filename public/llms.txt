@@ -1,0 +1,105 @@
+# אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות — Generative Engine Optimization Map
+
+> A unique e-commerce store specializing in physical products designed to support people going through career transitions. The product lineup includes a career change journal, career change crystals/stones, and a board game focused on career change and freelance writing. The brand has a holistic, introspective, and empowering vibe — blending self-development tools with creative and spiritual elements to guide people on their career transformation journey.
+
+---
+
+## Pages
+
+### בית
+https://-4b1cfc22.zappy5.app
+גלי כלים ייחודיים כמו מחברת לשינוי קריירה, קריסטלים ומשחק כתיבה שידריכו אותך במסע לשינוי מקצועי. התחילי לעצב את העתיד שלך עוד היום.
+
+### כלים למסע
+https://-4b1cfc22.zappy5.app/tools-for-the-journey
+צללי לאוסף המוצרים שלנו: מחברת לשינוי קריירה, קריסטלים מעוררי השראה ומשחק כתיבה עצמאית. כל מה שצריך כדי להפוך את המסע שלך למרגש וממוקד.
+
+### אודות המסע
+https://-4b1cfc22.zappy5.app/about-the-journey
+הכירי את החזון שמאחורי המותג: שילוב של צמיחה אישית, כלים רוחניים ומשחקים יצירתיים שיעזרו לך לגלות איך לשנות קריירה בגיל 40 ומעבר. בואי לגלות את הכוח שבך.
+
+### צור קשר
+https://-4b1cfc22.zappy5.app/contact
+יש לך שאלות על מחברת לשינוי קריירה או הכלים שלנו? צרי קשר עכשיו וקבלי תמיכה אישית שתעזור לך לעשות את הצעד הראשון לקריירה החדשה שלך.
+
+### Products
+https://-4b1cfc22.zappy5.app/products
+המוצרים שלנו - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
+
+### Cart
+https://-4b1cfc22.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-4b1cfc22.zappy5.app/checkout
+תשלום
+
+### Login
+https://-4b1cfc22.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-4b1cfc22.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-4b1cfc22.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-4b1cfc22.zappy5.app/product/:slug
+פרטי המוצר - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
+
+### Category
+https://-4b1cfc22.zappy5.app/category/:slug
+מוצרים - אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
+
+### תודה שפנית
+https://-4b1cfc22.zappy5.app/thank-you
+אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות - תודה שפנית
+
+## Legal & Policy
+
+### Privacy Policy
+https://-4b1cfc22.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-4b1cfc22.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-4b1cfc22.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About אם את חושבת על שינוי קריירה כנראה שזה מה שאת צריכה לעשות
+A unique e-commerce store specializing in physical products designed to support people going through career transitions. The product lineup includes a career change journal, career change crystals/stones, and a board game focused on career change and freelance writing. The brand has a holistic, introspective, and empowering vibe — blending self-development tools with creative and spiritual elements to guide people on their career transformation journey.
+
+## Target Audience
+- אנשים שעוברים תהליך שינוי קריירה
+- משני קריירה בתהליך
+- כותבים עצמאיים
+- מקצוענים באמצע הקריירה
+
+## Industry
+E-commerce / Career Development
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-4b1cfc22.zappy5.app/sitemap.xml
+- Robots: https://-4b1cfc22.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-4b1cfc22.zappy5.app/llms-full.txt
+- Products (JSON): https://-4b1cfc22.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-4b1cfc22.zappy5.app/product-feed.xml
